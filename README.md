@@ -236,7 +236,7 @@ script in its section "Changes from the PC script", and [xbox/PORTS.md](xbox/POR
 
 - [CodXe IW5](https://github.com/xecli/codxe/tree/iw5): the plugin. Install it first.
 - [Starter Pack](https://github.com/xecli/iw5-xbox-starter-pack): menu theme, fonts, Global Thermonuclear War, a test
-  room and 28 example mods with source.
+  room and 30 example mods with source.
 - [Bot Warfare SE 2.4.1-XenonSE](https://github.com/xecli/iw5-bot-warfare-xenon/tree/xenonse): bots, with a host menu
   made for a TV and a controller.
 - [IW5 Xbox Script Collection](https://github.com/xecli/IW5-Xbox-Script-Collection/tree/xbox-ports) (this repository):
