@@ -3,7 +3,7 @@
 A port of Resxt's [`mapvote/mapvote.gsc`](../../mapvote/mapvote.gsc) from
 [Plutonium-IW5-Scripts](https://github.com/Resxt/Plutonium-IW5-Scripts). All credit for the script goes to Resxt. Their
 repository has no licence file. Resxt's map vote is inspired by [LastDemon99's
-IW5_VoteSystem](https://github.com/LastDemon99/IW5_VoteSystem); thanks to them too.
+IW5_VoteSystem](https://github.com/LastDemon99/IW5-Sripts/tree/main/GSC/VoteSystem); thanks to them too.
 
 ## What it does
 

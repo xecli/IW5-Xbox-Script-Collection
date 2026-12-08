@@ -226,7 +226,7 @@ script in its section "Changes from the PC script", and [xbox/PORTS.md](xbox/POR
 
 - Resxt: the original scripts. All credit for the scripts goes to them.
 - LastDemon99: Resxt's map vote is inspired by their
-  [IW5_VoteSystem](https://github.com/LastDemon99/IW5_VoteSystem).
+  [IW5_VoteSystem](https://github.com/LastDemon99/IW5-Sripts/tree/main/GSC/VoteSystem).
 - Xbox 360 ports by XeCLI.
 - Built with [gsc-tool](https://github.com/xensik/gsc-tool) by xensik and [OpenAssetTools IW5 Xbox
   360](https://github.com/xecli/OpenAssetTools/tree/iw5-xenon), our fork of
