@@ -1,0 +1,52 @@
+# Build output and working folders (made by the tools; never committed)
+build/
+__pycache__/
+*.pyc
+*.unpatched
+/_stock/
+/_stock_src/
+/_stock.tmp/
+/_bundles/
+/_work/
+
+# Test-only tools (test bundles with test bots; never part of a release)
+/tools/build-bundle.sh
+/tools/bundle-docs.py
+
+# Ports. build-all.sh regenerates every port folder here; the ports of the release are tracked.
+# Anything else a build leaves here stays out.
+/rx_*/
+!/rx_all_or_nothing/
+!/rx_anti_hardscope/
+!/rx_auto_weapons_rewards/
+!/rx_autoassign_team/
+!/rx_camera_vote_button/
+!/rx_change_team_names/
+!/rx_chaos/
+!/rx_disable_damages/
+!/rx_disable_nuke_killstreak/
+!/rx_display_player_stats/
+!/rx_give_perks_on_spawn/
+!/rx_gun_game/
+!/rx_hardcore_tweaks/
+!/rx_jump_monitor/
+!/rx_kamikaze/
+!/rx_kill_players_under_map/
+!/rx_kill_stuck_bots/
+!/rx_launchers_rewards/
+!/rx_mapvote/
+!/rx_menu/
+!/rx_menu_cheats/
+!/rx_menu_mapmode/
+!/rx_nuke_all/
+!/rx_nuke_all_but_fog/
+!/rx_nuke_emp/
+!/rx_nuke_slowmo/
+!/rx_nuke_vision/
+!/rx_one_in_the_chamber/
+!/rx_remove_heavy_weapon_slow/
+!/rx_replace_with_snipers/
+!/rx_show_text_on_first_spawn/
+!/rx_sniper_attachment_button/
+!/rx_suicide_button/
+!/rx_welcome_message/
