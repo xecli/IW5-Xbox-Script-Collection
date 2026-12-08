@@ -12,8 +12,6 @@
   <a href="https://x.com/saveeditors"><img src="docs/images/button-x.svg" width="250" height="40" alt="Follow us on X: @saveeditors"></a>
 </p>
 
-# IW5 Xbox Script Collection
-
 **v1.0.0**: 34 ports, for CodXe IW5 v1.0.0 (Modern Warfare 3 multiplayer, Xbox 360, TU24)
 
 Game modes and gameplay scripts for Call of Duty: Modern Warfare 3 on the Xbox 360: Gun Game, One in the Chamber,
